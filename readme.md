@@ -7,6 +7,12 @@
 [![GitHub Followers](https://www.shieldcn.dev/github/followers/coder-tejas.svg?variant=secondary&size=sm)](https://github.com/coder-tejas?tab=followers) [![GitHub Stars](https://www.shieldcn.dev/github/user-stars/coder-tejas.svg?variant=secondary&size=sm)](https://github.com/coder-tejas?tab=repositories) [![Public Repos](https://www.shieldcn.dev/badge/Repos-74-2563eb.svg?logo=github&variant=secondary&size=sm)](https://github.com/coder-tejas?tab=repositories)
 
 </div>
+ ██████╗  ██████╗ ██████╗ ███████╗██████╗     ████████╗███████╗     ██╗ █████╗  ██████╗
+██╔════╝ ██╔═══██╗██╔══██╗██╔════╝██╔══██╗    ╚══██╔══╝██╔════╝     ██║██╔══██╗██╔════╝
+██║      ██║   ██║██║  ██║█████╗  ██████╔╝       ██║   █████╗       ██║███████║╚█████╗ 
+██║      ██║   ██║██║  ██║██╔══╝  ██╔══██╗       ██║   ██╔══╝  ██   ██║██╔══██║ ╚═══██╗
+╚██████╗ ╚██████╔╝██████╔╝███████╗██║  ██║       ██║   ███████╗╚█████╔╝██║  ██║██████╔╝
+ ╚═════╝  ╚═════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝       ╚═╝   ╚══════╝ ╚════╝ ╚═╝  ╚═╝╚═════╝
 
 ## 🛠️ Skills & Technologies
 
